@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-08-21T14:06:38 IST" name="Selenium 101 Certification Parallel Suite" finished-at="2026-08-21T14:08:08 IST" duration-ms="89839">
+    <groups>
+    </groups>
+    <test started-at="2026-08-21T14:06:38 IST" name="Chrome Test Suite - Windows 11" finished-at="2026-08-21T14:07:47 IST" duration-ms="68876">
+      <class name="tests.InputFormSubmitTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String,java.lang.reflect.Method)[pri:0, instance:tests.InputFormSubmitTest@1a04f701]" started-at="2026-08-21T14:07:22 IST" name="setUp" finished-at="2026-08-21T14:07:34 IST" duration-ms="12834" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Windows 11]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[public void tests.InputFormSubmitTest.testInputFormSubmit()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInputFormSubmit()[pri:0, instance:tests.InputFormSubmitTest@1a04f701]" started-at="2026-08-21T14:07:34 IST" name="testInputFormSubmit" description="Scenario 3: Validate HTML5 form validation and successful form submission" finished-at="2026-08-21T14:07:47 IST" duration-ms="12369" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInputFormSubmit -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.InputFormSubmitTest@1a04f701]" started-at="2026-08-21T14:07:47 IST" name="tearDown" finished-at="2026-08-21T14:07:47 IST" duration-ms="469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.InputFormSubmitTest -->
+      <class name="tests.DragDropSlidersTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String,java.lang.reflect.Method)[pri:0, instance:tests.DragDropSlidersTest@2f112965]" started-at="2026-08-21T14:07:00 IST" name="setUp" finished-at="2026-08-21T14:07:13 IST" duration-ms="13391" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Windows 11]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[public void tests.DragDropSlidersTest.testDragAndDropSlider()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDragAndDropSlider()[pri:0, instance:tests.DragDropSlidersTest@2f112965]" started-at="2026-08-21T14:07:13 IST" name="testDragAndDropSlider" description="Scenario 2: Validate slider movement to target value 95" finished-at="2026-08-21T14:07:21 IST" duration-ms="7811" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDragAndDropSlider -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DragDropSlidersTest@2f112965]" started-at="2026-08-21T14:07:21 IST" name="tearDown" finished-at="2026-08-21T14:07:22 IST" duration-ms="492" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.DragDropSlidersTest -->
+      <class name="tests.SimpleFormTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String,java.lang.reflect.Method)[pri:0, instance:tests.SimpleFormTest@184cf7cf]" started-at="2026-08-21T14:06:38 IST" name="setUp" finished-at="2026-08-21T14:06:54 IST" duration-ms="15296" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Windows 11]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[public void tests.SimpleFormTest.testSimpleFormDemo()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSimpleFormDemo()[pri:0, instance:tests.SimpleFormTest@184cf7cf]" started-at="2026-08-21T14:06:54 IST" name="testSimpleFormDemo" description="Scenario 1: Validate Simple Form Demo message input and display" finished-at="2026-08-21T14:06:59 IST" duration-ms="5701" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSimpleFormDemo -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SimpleFormTest@184cf7cf]" started-at="2026-08-21T14:06:59 IST" name="tearDown" finished-at="2026-08-21T14:07:00 IST" duration-ms="478" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.SimpleFormTest -->
+    </test> <!-- Chrome Test Suite - Windows 11 -->
+    <test started-at="2026-08-21T14:06:38 IST" name="Safari Test Suite - macOS Sonoma" finished-at="2026-08-21T14:08:08 IST" duration-ms="89839">
+      <class name="tests.InputFormSubmitTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String,java.lang.reflect.Method)[pri:0, instance:tests.InputFormSubmitTest@2f7c2f4f]" started-at="2026-08-21T14:07:30 IST" name="setUp" finished-at="2026-08-21T14:07:44 IST" duration-ms="13758" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[safari]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[macOS Sonoma]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[public void tests.InputFormSubmitTest.testInputFormSubmit()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInputFormSubmit()[pri:0, instance:tests.InputFormSubmitTest@2f7c2f4f]" started-at="2026-08-21T14:07:44 IST" name="testInputFormSubmit" description="Scenario 3: Validate HTML5 form validation and successful form submission" finished-at="2026-08-21T14:08:08 IST" duration-ms="24065" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInputFormSubmit -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.InputFormSubmitTest@2f7c2f4f]" started-at="2026-08-21T14:08:08 IST" name="tearDown" finished-at="2026-08-21T14:08:08 IST" duration-ms="328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.InputFormSubmitTest -->
+      <class name="tests.DragDropSlidersTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String,java.lang.reflect.Method)[pri:0, instance:tests.DragDropSlidersTest@1b1473ab]" started-at="2026-08-21T14:07:03 IST" name="setUp" finished-at="2026-08-21T14:07:17 IST" duration-ms="13934" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[safari]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[macOS Sonoma]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[public void tests.DragDropSlidersTest.testDragAndDropSlider()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDragAndDropSlider()[pri:0, instance:tests.DragDropSlidersTest@1b1473ab]" started-at="2026-08-21T14:07:17 IST" name="testDragAndDropSlider" description="Scenario 2: Validate slider movement to target value 95" finished-at="2026-08-21T14:07:30 IST" duration-ms="12480" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDragAndDropSlider -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DragDropSlidersTest@1b1473ab]" started-at="2026-08-21T14:07:30 IST" name="tearDown" finished-at="2026-08-21T14:07:30 IST" duration-ms="300" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.DragDropSlidersTest -->
+      <class name="tests.SimpleFormTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String,java.lang.reflect.Method)[pri:0, instance:tests.SimpleFormTest@149e0f5d]" started-at="2026-08-21T14:06:38 IST" name="setUp" finished-at="2026-08-21T14:06:54 IST" duration-ms="16001" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[safari]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[macOS Sonoma]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[public void tests.SimpleFormTest.testSimpleFormDemo()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSimpleFormDemo()[pri:0, instance:tests.SimpleFormTest@149e0f5d]" started-at="2026-08-21T14:06:54 IST" name="testSimpleFormDemo" description="Scenario 1: Validate Simple Form Demo message input and display" finished-at="2026-08-21T14:07:03 IST" duration-ms="8633" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSimpleFormDemo -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SimpleFormTest@149e0f5d]" started-at="2026-08-21T14:07:03 IST" name="tearDown" finished-at="2026-08-21T14:07:03 IST" duration-ms="309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.SimpleFormTest -->
+    </test> <!-- Safari Test Suite - macOS Sonoma -->
+  </suite> <!-- Selenium 101 Certification Parallel Suite -->
+</testng-results>
